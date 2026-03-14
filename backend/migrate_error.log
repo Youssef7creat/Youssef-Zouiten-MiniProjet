@@ -1,0 +1,41 @@
+
+  Dropping all tables  43ms DONE
+
+   INFO  Preparing database.  
+
+  Creating migration table  33ms DONE
+
+   INFO  Running migrations.  
+
+  2019_12_14_000001_create_personal_access_tokens_table  69ms DONE
+  2024_01_01_000001_create_users_table  43ms DONE
+  2024_01_01_000002_create_classes_table  21ms DONE
+  2024_01_01_000003_create_teachers_table  25ms DONE
+  2024_01_01_000004_create_students_table  44ms DONE
+  2024_01_01_000005_create_modules_table  44ms DONE
+  2024_01_01_000006_create_schedules_table  22ms DONE
+  2024_01_01_000007_create_grades_table  23ms DONE
+  2024_01_01_000008_create_documents_table  22ms DONE
+  2024_01_01_000009_create_personal_access_tokens_table  2ms FAIL
+
+   Illuminate\Database\QueryException 
+
+  SQLSTATE[HY000]: General error: 1 table "personal_access_tokens" already exists (Connection: sqlite, SQL: create table "personal_access_tokens" ("id" integer primary key autoincrement not null, "tokenable_type" varchar not null, "tokenable_id" integer not null, "name" varchar not null, "token" varchar not null, "abilities" text, "last_used_at" datetime, "expires_at" datetime, "created_at" datetime, "updated_at" datetime))
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:829
+    825▕                     $this->getName(), $query, $this->prepareBindings($bindings), $e
+    826▕                 );
+    827▕             }
+    828▕ 
+  ➜ 829▕             throw new QueryException(
+    830▕                 $this->getName(), $query, $this->prepareBindings($bindings), $e
+    831▕             );
+    832▕         }
+    833▕     }
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:581
+      PDOException::("SQLSTATE[HY000]: General error: 1 table "personal_access_tokens" already exists")
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connection.php:581
+      PDO::prepare("create table "personal_access_tokens" ("id" integer primary key autoincrement not null, "tokenable_type" varchar not null, "tokenable_id" integer not null, "name" varchar not null, "token" varchar not null, "abilities" text, "last_used_at" datetime, "expires_at" datetime, "created_at" datetime, "updated_at" datetime)")
+

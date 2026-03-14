@@ -1,0 +1,29 @@
+{
+    "folders": [
+        {
+            "name": "Frontend (React)",
+            "path": "frontend"
+        },
+        {
+            "name": "Backend (Laravel)",
+            "path": "backend"
+        },
+        {
+            "name": "Root Project",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "**/node_modules": true,
+            "**/vendor": true,
+            "**/.git": true
+        },
+        "search.exclude": {
+            "**/node_modules": true,
+            "**/vendor": true,
+            "**/.git": true
+        },
+        "editor.formatOnSave": true
+    }
+}
